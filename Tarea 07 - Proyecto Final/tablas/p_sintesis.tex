@@ -1,0 +1,11 @@
+\begin{tabular}{l r r r r r r r r}
+\toprule
+\rowcolor{Azul1!50}
+Método & Orden $h$ & Orden $\Delta t$ & $\Delta t_c$ [s] & $\min C/\max C$ & Error art. \% & ms/paso & Otra clase \% & Área vs ref. \% \\
+\midrule
+FTCS & $2.00$ & $1.00$ & $0.3117$ & $-3.87\times10^{-1}$ & $19.52$ & $0.34$ & $1.1$ & $-0.5$ \\
+Upwind & $0.99$ & $1.00$ & $0.3023$ & $0$ & $42.99$ & $0.34$ & $4.5$ & $+14.4$ \\
+Crank-Nicolson & $2.00$ & $2.00$ & sin límite & $-3.87\times10^{-1}$ & $19.50$ & $4.97$ & $0.9$ & $-0.5$ \\
+ADI & $2.00$ & $2.00$ & sin límite & $-3.87\times10^{-1}$ & $19.50$ & $0.82$ & $0.9$ & $-0.5$ \\
+\bottomrule
+\end{tabular}

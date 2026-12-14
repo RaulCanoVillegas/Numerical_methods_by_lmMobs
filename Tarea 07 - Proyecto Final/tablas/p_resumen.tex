@@ -1,0 +1,11 @@
+\begin{tabular}{l r r r r r}
+\toprule
+\rowcolor{Azul1!50}
+Método & Orden en $h$ & Orden en $\Delta t$ & $\Delta t_c$ ($u=0.5$) & $\min C/\max C$ ($\mathrm{Pe}=10$) & ms por paso ($N=160$) \\
+\midrule
+FTCS & $2.00$ & $1.00$ & $0.3117$ s & $-3.87\times10^{-1}$ & $0.34$ \\
+Upwind & $0.99$ & $1.00$ & $0.3023$ s & $0$ & $0.34$ \\
+Crank-Nicolson & $2.00$ & $2.00$ & sin límite & $-3.87\times10^{-1}$ & $4.97$ \\
+ADI & $2.00$ & $2.00$ & sin límite & $-3.87\times10^{-1}$ & $0.82$ \\
+\bottomrule
+\end{tabular}

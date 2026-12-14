@@ -1,0 +1,16 @@
+\begin{tabular}{l r r r l}
+\toprule
+\rowcolor{Azul1!50}
+Método & $u$ & $\Delta t$ & $\Delta t/\Delta t_c$ & Resultado \\
+\midrule
+FTCS & $0.5$ & $0.2804$ & $0.90$ & estable (max$|C|$ final = 2.26) \\
+FTCS & $0.5$ & $0.3425$ & $1.10$ & diverge en t = 34.9 s \\
+FTCS & $0.5$ & $0.4673$ & $1.50$ & diverge en t = 11.2 s \\
+FTCS & $1.5$ & $0.1312$ & $0.90$ & estable (max$|C|$ final = 0.08) \\
+FTCS & $1.5$ & $0.1603$ & $1.10$ & estable (max$|C|$ final = 0.12) \\
+FTCS & $1.5$ & $0.2185$ & $1.50$ & estable (max$|C|$ final = 0.23) \\
+FTCS & $1.5$ & $0.2913$ & $2.00$ & estable (max$|C|$ final = 0.56) \\
+Upwind & $0.5$ & $0.2720$ & $0.90$ & estable (max$|C|$ final = 0.95) \\
+Upwind & $0.5$ & $0.3322$ & $1.10$ & diverge en t = 47.8 s \\
+\bottomrule
+\end{tabular}
